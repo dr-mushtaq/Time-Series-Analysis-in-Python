@@ -228,6 +228,7 @@ Join us in creating, sharing, and implementing NLP solutions. Your contributions
 | Title/link| Description | Code |
 |---|---|---|
 |[**✅1- learngood**](https://www.learngood.com/#/youtube-series/Andrej%20Karpathy%20-%20Large%20Language%20Models%20for%20the%20General%20Audience)|It is Videos and github|---|
+|[**✅2-Forecasting: Principles and Practice**](https://otexts.com/fpp3/)|It is Videos and github|---|
 
 ## 👁️ Chapter3: - **Important Social medica Groups**
 | Title/link| Description | Code |
